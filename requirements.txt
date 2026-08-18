@@ -1,6 +1,6 @@
-streamlit
-openai
-pydub
-streamlit-mic-recorder
-weasyprint
-faster-whisper
+streamlit==1.61.1
+openai==3.2.0
+pydub==0.25.1
+streamlit-mic-recorder==0.0.8
+weasyprint==69.0
+faster-whisper==1.2.1
