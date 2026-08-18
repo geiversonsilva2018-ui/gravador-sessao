@@ -66,13 +66,13 @@ def carregar_config():
         or "",
         "base_url": st.secrets.get("USER_OPENAI_BASE_URL")
         or os.getenv("USER_OPENAI_BASE_URL")
-        or "",
+        or "https://api.groq.com/openai/v1",
         "modelo_transcricao": st.secrets.get("USER_OPENAI_MODELO_TRANSCRICAO")
         or os.getenv("USER_OPENAI_MODELO_TRANSCRICAO")
         or "whisper-1",
         "modelo_gpt": st.secrets.get("USER_OPENAI_MODELO_GPT")
         or os.getenv("USER_OPENAI_MODELO_GPT")
-        or "gpt-4o",
+        or "openai/gpt-oss-120b",
         "motor_transcricao": st.secrets.get("USER_MOTOR_TRANSCRICAO")
         or os.getenv("USER_MOTOR_TRANSCRICAO")
         or "local",

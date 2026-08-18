@@ -35,7 +35,7 @@ Edite `.streamlit/secrets.toml`:
    ```toml
    USER_OPENAI_API_KEY = "sua-chave-groq-aqui"
    USER_OPENAI_BASE_URL = "https://api.groq.com/openai/v1"
-   USER_OPENAI_MODELO_GPT = "llama-3.3-70b-versatile"
+   USER_OPENAI_MODELO_GPT = "openai/gpt-oss-120b"
    ```
 
 Sem chave configurada, o app ainda transcreve e exporta normalmente (PDF, TXT, WhatsApp); apenas o resumo clínico fica desativado.
@@ -66,7 +66,7 @@ O app fica acessível no celular por um link fixo (https://seu-app.streamlit.app
    - O arquivo `app.py` e `packages.txt` são detectados automaticamente
 4. **Configurar a chave gratuita do Groq** no painel do Streamlit:
    - No app publicado, acesse "Manage app" → "Settings" → "Secrets"
-   - Cole o conteúdo de `.streamlit/secrets.example.toml` (sem as chaves em branco) e informe `USER_OPENAI_API_KEY = "sua-chave-groq-aqui"`
+   - Cole o conteúdo de `.streamlit/secrets.example.toml` e informe `USER_OPENAI_API_KEY = "sua-chave-groq-aqui"`
    - Salve e o app reinicia
 5. **Usar no celular**: abra o link publicado e, se quiser, "Adicionar à tela inicial".
 
