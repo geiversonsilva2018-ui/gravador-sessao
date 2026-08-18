@@ -1,0 +1,6 @@
+streamlit
+openai
+pydub
+streamlit-mic-recorder
+weasyprint
+faster-whisper

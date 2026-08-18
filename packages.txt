@@ -1,0 +1,9 @@
+# System dependencies for Streamlit Community Cloud
+ffmpeg
+libpango-1.0-0
+libpangoft2-1.0-0
+libharfbuzz0b
+libffi-dev
+libcairo2
+libgdk-pixbuf-2.0-0
+fonts-liberation

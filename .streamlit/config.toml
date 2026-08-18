@@ -1,0 +1,11 @@
+[browser]
+serverAddress = "localhost"
+gatherUsageStats = false
+
+[server]
+enableXsrfProtection = false
+enableCORS = false
+headless = true
+
+[theme]
+base = "light"

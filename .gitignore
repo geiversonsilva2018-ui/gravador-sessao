@@ -111,6 +111,9 @@
 *.pem
 *.key
 
+# Streamlit secrets (never commit real keys)
+**/.streamlit/secrets.toml
+
 # Temporary files
 *.tmp
 *.temp
